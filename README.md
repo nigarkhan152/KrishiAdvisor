@@ -41,3 +41,6 @@ Get real-time weather data and suggested crops.
 You can check the detailed project synopsis here:
 👉 View Synopsis
  [View Synopsis](./krishiApp.pdf)
+
+Run Command--------
+uvicorn api.main:app --reload
