@@ -44,3 +44,11 @@ You can check the detailed project synopsis here:
 
 Run Command--------
 uvicorn api.main:app --reload
+
+
+![Homepage](./UI/Home.png)
+![Disease Detection](./UI/DiseaseDetection.png)
+![About](./UI/About1.png)
+(./UI/About2.png)
+(./UI/About3.png)
+(./UI/Abou4.png)
