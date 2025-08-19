@@ -51,4 +51,4 @@ uvicorn api.main:app --reload
 ![About](./UI/About1.png)
 ![About2](./UI/About2.png)
 ![About3](./UI/About3.png)
-![About4](./UI/Abou4.png)
+![About4](./UI/About4.png)
